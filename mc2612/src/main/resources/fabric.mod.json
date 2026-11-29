@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "bluetops",
+  "version": "${version}",
+  "name": "BlueTops",
+  "description": "Chunk-level terrain regrading from survey data using TIN surfaces at bit resolution.",
+  "authors": ["Bluejay"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bluetops/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.bluejay.bluetops.BlueTopsMod"
+    ],
+    "client": [
+      "me.bluejay.bluetops.client.BlueTopsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "chiselsandbits": "*"
+  }
+}

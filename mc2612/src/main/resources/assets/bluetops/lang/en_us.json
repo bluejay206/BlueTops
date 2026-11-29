@@ -1,0 +1,15 @@
+{
+  "item.bluetops.regrade_tool": "Regrade Tool",
+  "item.bluetops.regrade_chunk": "Regrade Chunk",
+  "item.bluetops.regrade_area": "Regrade 3x3",
+  "item.bluetops.regrade_surface": "Regrade Single Surface",
+  "item.bluetops.remove_tool": "Remove Block",
+  "item.bluetops.remove_chunk": "Remove Chunk",
+  "item.bluetops.add_node": "Add Node",
+  "item.bluetops.add_node_player": "Add Node (Player)",
+  "key.bluetops.markers": "Toggle Markers",
+  "key.bluetops.add_node_player": "Add Node at Player",
+  "item.bluetops.delete_node": "Delete Node",
+  "item.bluetops.hub": "BlueTops Hub",
+  "itemGroup.bluetops.main": "BlueTops"
+}

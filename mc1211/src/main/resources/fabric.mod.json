@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bluetops",
+  "version": "${version}",
+  "name": "BlueTops",
+  "description": "Chunk-level terrain regrading from survey CSV (1.21.1).",
+  "authors": ["bluejay"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.bluejay.bluetops.BlueTops"],
+    "client": ["me.bluejay.bluetops.client.BlueTopsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "chiselsandbits": "*"
+  }
+}
